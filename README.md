@@ -1,36 +1,34 @@
-# 🔪 The Mystery of Hill House
+“You see, but you do not observe.”
+— Sherlock Holmes
+
+You have always admired Sherlock Holmes — not for the interrogations, but for the observations.
+The smallest inconsistency often reveals more than a hundred questions ever could.
 
 Last night at **Hill House**, the host **Sam** was found dead.
-Five guests were present: **John, Tom, Alex, Mike, Lisa**.
-Each guest wrote what they "remember" on their own branch.
-Some are lying. Some only speak half truth. 
 
-## Your mission, Detective
+Six guests were present:
+**John, Tom, Alex, Dora, Lisa, and Jabri Shayar.**
 
-Investigate every branch, follow the chain of clues, and open a Pull
-Request titled `I solved it_team number` into `main` containing a file `verdict.md`:
+But Sam’s death was not the only mystery that emerged before dawn.
 
-```
-Culprit: <name>
-Room: <room>
-Weapon: <weapon>
-```
+Hill House’s most prized heirloom — a priceless **70-carat sapphire locket** — had vanished the very same night.
 
-## Suspects, rooms, weapons
+By morning, all six guests had already been taken into custody by the London police.
 
-- **Suspects:** John, Tom, Alex, Mike, Lisa
-- **Rooms:** 1-Library  2-Kitchen  3-Garden  4-Study  5-Attic
-- **Weapons:** Rope, Wrench, Candlestick, Dagger, Poison
+Scotland Yard has no use for amateur Holmeses. You will not meet the suspects, nor hear their voices. Only the words they put down on the night of the crime — taken once, sealed in their `notebook.md`, and passed to you untouched — are yours to read.
 
-## Where to start
+All you have are the fragments they left behind.
 
-Start with **John** — he talks the most. Read his commit history carefully,
-not just his files.
+Each guest wrote what they “remember” on their own branch.
+Some are lying.
+Some speak only half-truths.
+And some hide their truths where few would think to look.
 
-```
-git checkout john
-```
+Somewhere within these branches lies the truth.
 
-Good luck. Trust nothing. Verify with Git.
+Find:
+- the killer
+- the weapon
+- the room hiding Hill House’s missing sapphire
 
-— The Host
+**Begin with John.** He speaks plainly and offers no alibi to break — a man with nothing to hide rarely needs one. Start there, and let his honesty point you toward those who guard their words more carefully.
