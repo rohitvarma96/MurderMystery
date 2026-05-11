@@ -1,0 +1,3 @@
+/* Presence of this file = left half is loaded. Used to enable the assemble button. */
+:root { --left-loaded: 1; }
+.half-left { opacity: 1; }
