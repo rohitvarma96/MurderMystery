@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hill House — Evidence Reconstruction Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- These two files only exist on their respective branches. After merging,
+       both files are present and the photo can be reassembled. -->
+  <link rel="stylesheet" href="reveal-left.css">
+  <link rel="stylesheet" href="reveal-right.css">
+</head>
+<body>
+  <main class="lab">
+    <header>
+      <h1>🕵️‍♀️ HILL HOUSE FORENSICS</h1>
+      <p class="subtitle">Evidence Reconstruction Lab &middot; Case #1885</p>
+    </header>
+
+    <section class="status" id="status">
+      <div class="evidence-line">
+        <span class="dot" data-side="left"></span>
+        <span class="state" data-side="left"></span>
+      </div>
+      <div class="evidence-line">
+        <span class="dot" data-side="right"></span>
+        <span class="state" data-side="right"></span>
+      </div>
+    </section>
+
+    <section class="stage" id="stage" aria-label="Photo reconstruction stage">
+      <!-- LEFT HALF -->
+
+      <div class="gap">
+        <div class="caution">⚠ EVIDENCE ⚠</div>
+      </div>
+
+      <!-- RIGHT HALF -->
+    </section>
+
+    <section class="controls">
+      <button class="reveal-btn" id="revealBtn" type="button" hidden>
+        🧩 ASSEMBLE THE EVIDENCE
+      </button>
+      <p class="scan-hint" id="scanHint" hidden>
+        📱 Hold your phone camera up to the screen, Detective.<br>
+        <span class="muted">(Don't lick the evidence.)</span>
+      </p>
+    </section>
+
+    <footer>
+    </footer>
+  </main>
+
+  <script src="lab.js"></script>
+  <script src="autoreload.js"></script>
+</body>
+</html>
