@@ -30,3 +30,5 @@ Find:
 - the killer
 - the weapon
 - the room hiding Hill House’s missing sapphire
+
+**Begin with John.** He speaks plainly and offers no alibi to break — a man with nothing to hide rarely needs one. Start there, and let his honesty point you toward those who guard their words more carefully.
