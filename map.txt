@@ -1,0 +1,11 @@
+Hill House has 5 rooms, numbered as you enter clockwise:
+  1 - Library
+  2 - Kitchen
+  3 - Garden
+  4 - Study
+  5 - Attic
+
+==================
+All that I can tell
+
+Culprit was seen going in the following room: ← ↓ → ↓ ←  or  → ↓ ← ↓ →
